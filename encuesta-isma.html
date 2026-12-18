@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brief de marca · Clases de boxeo con Isma</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;600;800&family=Archivo+Black&family=Bebas+Neue&family=Montserrat:wght@800&family=Oswald:wght@700&family=Playfair+Display:wght@700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f0f10);--ink:light-dark(#141414,#f1f1f1);--mute:light-dark(#5d5d5d,#a9a9a9);--line:light-dark(#e3e3e3,#2a2a2c);--card:light-dark(#fafafa,#18181a);--red:#d7262e}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header{background:#111;color:#fff;padding:40px 16px 34px;border-bottom:6px solid var(--red)}
+.wrap{max-width:720px;margin:0 auto}
+header h1{font:400 clamp(38px,9vw,56px)/1.02 Anton,Impact,sans-serif;margin:0 0 12px;letter-spacing:.3px}
+header h1 span{display:block;font-size:.5em;color:#bdbdbd}
+header p{margin:0;color:#dedede;max-width:60ch}
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.bar .wrap{display:flex;align-items:center;gap:12px;padding:10px 16px}
+.track{flex:1;height:8px;background:var(--line);border-radius:9px;overflow:hidden}
+.fill{height:100%;width:0;background:var(--red);transition:width .3s}
+.count{font-size:14px;color:var(--mute);white-space:nowrap}
+</style>
+<header><div class="wrap">
+<h1><span>Brief de marca</span>Clases de boxeo con Isma</h1>
+<p>Responde en unos 5 minutos y editamos los videos de tus clases con tu estilo: colores, letra, tono y música.</p>
+</div></header>
+<div class="bar"><div class="wrap"><div class="track"><div class="fill" id="fill"></div></div><div class="count" id="count">0 de 0</div></div></div>
+
+<style>
+main{padding:8px 16px 40px}
+section.q{padding:26px 0;border-bottom:1px solid var(--line)}
+.q h2{font:800 20px/1.25 Archivo,sans-serif;margin:0 0 4px}
+.q h2 b{color:var(--red);margin-right:6px}
+.hint{color:var(--mute);font-size:15px;margin:0 0 14px}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opt input{position:absolute;opacity:0;pointer-events:none}
+.opt>span{display:inline-flex;align-items:center;min-height:44px;padding:8px 16px;border:1.5px solid var(--line);border-radius:999px;background:var(--card);cursor:pointer;font-weight:600;font-size:15px}
+.opt input:checked+span{background:var(--red);border-color:var(--red);color:#fff}
+.opt input:focus-visible+span{outline:3px solid var(--red);outline-offset:2px}
+.opt input:disabled+span{opacity:.4;cursor:not-allowed}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,150px),1fr));gap:10px}
+.grid .opt>span{display:flex;flex-direction:column;align-items:flex-start;gap:8px;border-radius:12px;padding:14px;height:100%}
+.grid .opt input:checked+span{background:var(--card);color:var(--ink);border-color:var(--red);box-shadow:0 0 0 2px var(--red)}
+.sw{display:flex;width:100%;height:46px;border-radius:8px;overflow:hidden;border:1px solid var(--line)}
+.sw i{flex:1}
+.sample{font-size:clamp(19px,5.4vw,26px);white-space:nowrap;max-width:100%;overflow:hidden;line-height:1.1}
+.sub{font-weight:400;font-size:14px;color:var(--mute)}
+textarea,input[type=text]{width:100%;font:16px/1.45 Archivo,sans-serif;padding:12px 14px;border:1.5px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink)}
+textarea{min-height:92px;resize:vertical}
+textarea:focus,input[type=text]:focus{outline:3px solid var(--red);outline-offset:1px;border-color:var(--red)}
+.extra{margin-top:12px}
+</style>
+<main><div class="wrap" id="form"></div></main>
+
+<style>
+.send{background:#111;color:#fff;padding:36px 16px 48px}
+.send h2{font:400 34px/1.05 Anton,sans-serif;margin:0 0 8px}
+.send p{color:#d0d0d0;margin:0 0 18px}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 22px;border-radius:999px;font:800 16px Archivo,sans-serif;text-decoration:none;border:0;cursor:pointer}
+.wa{background:#1fae54;color:#fff}
+.cp{background:#fff;color:#111}
+.btn:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+#ok{color:#8fe3a8;font-size:15px;min-height:1.5em;margin-top:10px}
+footer{font-size:13px;color:#9a9a9a;margin-top:22px}
+</style>
+<section class="send"><div class="wrap">
+<h2>¿Listo? Mándanos tus respuestas</h2>
+<p>Se abre WhatsApp con todo escrito. Solo elige el chat de César y envía.</p>
+<div class="btns">
+<a class="btn wa" id="wa" href="https://wa.me/" target="_blank" rel="noopener">Enviar por WhatsApp</a>
+<button class="btn cp" id="cp" type="button">Copiar respuestas</button>
+</div>
+<div id="ok" aria-live="polite"></div>
+<footer>Encuesta preparada por Tolma · El valor de intentarlo.</footer>
+</div></section>
+
+<script>
+{
+const CFG = {"brand": "Clases de boxeo con Isma", "sample": "BOX ISMA", "phone": "", "q": [{"id": "marca", "t": "text", "h": "¿Con qué nombre quieres que aparezcan las clases?", "ph": "Tu nombre, el de tu marca o tu @"}, {"id": "publico", "t": "chips", "max": 3, "h": "¿A quién quieres atraer a tus clases?", "hint": "Elige hasta 3.", "o": ["Principiantes", "Mujeres", "Niños y adolescentes", "Gente que quiere bajar de peso", "Gente que quiere aprender a defenderse", "Quienes quieren competir"]}, {"id": "clases", "t": "chips", "max": 2, "h": "¿Qué clases quieres empujar más?", "o": ["Personalizadas 1 a 1", "Grupales", "Ambas por igual"]}, {"id": "coach", "t": "card", "max": 1, "h": "¿Cómo quieres aparecer en cámara?", "o": [{"l": "Técnico", "d": "Coach serio que enseña"}, {"l": "Buena onda", "d": "Cercano, de confianza"}, {"l": "Intenso", "d": "Motivador, a full"}]}, {"id": "palabras", "t": "chips", "max": 3, "h": "¿Qué 3 palabras describen tus clases?", "hint": "Elige hasta 3.", "o": ["Agresiva", "Profesional", "Cercana", "Premium", "Divertida", "Técnica", "Motivadora", "Callejera", "Elegante", "Familiar", "Disciplinada", "Moderna"], "other": "¿Otra palabra? Escríbela aquí"}, {"id": "tono", "t": "card", "max": 1, "h": "¿Cómo quieres que hablen los videos?", "o": [{"l": "Motivacional", "d": "Épico, que den ganas de entrenar"}, {"l": "Cercano", "d": "Conversado, como un amigo"}, {"l": "Técnico", "d": "Educativo, con datos claros"}, {"l": "Con humor", "d": "Tendencias y memes"}, {"l": "Premium", "d": "Sobrio y cuidado"}]}, {"id": "colores_tiene", "t": "chips", "max": 1, "h": "¿Ya tienen colores de marca definidos?", "o": ["Sí, ya los tenemos", "Más o menos", "No, partamos de cero"], "other": "Si los tienen, escribe los colores o códigos (ej: rojo #C8102E y negro)"}, {"id": "paleta", "t": "palette", "max": 2, "h": "¿Qué paleta les gusta más para los videos?", "hint": "Elige hasta 2. Si ya tienen colores, marca la más parecida.", "o": [{"l": "Rojo ring", "c": ["#C8102E", "#111111", "#FFFFFF"]}, {"l": "Dorado campeón", "c": ["#D4A017", "#0B0B0B", "#F2F2F2"]}, {"l": "Azul combate", "c": ["#1F4FD8", "#0E1A2B", "#FFFFFF"]}, {"l": "Verde neón urbano", "c": ["#39E75F", "#121212", "#EDEDED"]}, {"l": "Arena y carbón", "c": ["#C9A27E", "#2B2B2B", "#F4EFE6"]}, {"l": "Blanco y negro", "c": ["#000000", "#8C8C8C", "#FFFFFF"]}]}, {"id": "tipografia", "t": "font", "max": 2, "h": "¿Qué letra les gusta para títulos y subtítulos?", "hint": "Elige hasta 2.", "o": [{"l": "Anton", "f": "Anton, Impact, sans-serif", "d": "Condensada, puro impacto"}, {"l": "Bebas Neue", "f": "'Bebas Neue', sans-serif", "d": "Deportiva y limpia"}, {"l": "Oswald", "f": "Oswald, sans-serif", "d": "Fuerte pero ordenada"}, {"l": "Montserrat", "f": "Montserrat, sans-serif", "d": "Moderna y redonda"}, {"l": "Archivo Black", "f": "'Archivo Black', sans-serif", "d": "Pesada y directa"}, {"l": "Playfair Display", "f": "'Playfair Display', serif", "d": "Elegante, tipo premium"}]}, {"id": "edicion", "t": "card", "max": 1, "h": "¿Qué estilo de edición prefieren?", "o": [{"l": "Rápida", "d": "Muchos cortes, zooms y efectos"}, {"l": "Limpia", "d": "Pausada, se luce la imagen"}, {"l": "Mixta", "d": "Rápida al inicio, después respira"}]}, {"id": "subtitulos", "t": "card", "max": 1, "h": "¿Cómo quieren los subtítulos?", "o": [{"l": "Grandes y animados", "d": "Palabra a palabra, al centro"}, {"l": "Sobrios", "d": "Una línea simple, abajo"}, {"l": "Con emojis y color", "d": "Más juguetones"}]}, {"id": "musica", "t": "chips", "max": 2, "h": "¿Qué música va con la marca?", "hint": "Elige hasta 2.", "o": ["Trap / reggaetón", "Rock / metal", "Electrónica", "Épica / cinematográfica", "Hip hop clásico", "Lo que esté en tendencia"]}, {"id": "transmitir", "t": "area", "h": "¿Qué quieren que sienta la gente al ver sus videos?", "ph": "Ej: que somos boxeadores de verdad, que se puede confiar en nosotros..."}, {"id": "referentes", "t": "area", "h": "¿Qué cuentas o marcas les gustan como referencia?", "ph": "Pega @ o nombres, del rubro o de cualquier otro"}, {"id": "nunca", "t": "area", "h": "¿Qué NO quieren ver nunca en sus videos?", "ph": "Ej: groserías, música de cierto tipo, mostrar el precio..."}, {"id": "diferencia", "t": "area", "h": "¿Qué te diferencia de otros profes de boxeo?", "ph": "Tu trayectoria, tu forma de enseñar, peleas, logros..."}, {"id": "logo", "t": "chips", "max": 1, "h": "¿Tienes logo?", "o": ["Sí, lo envío", "Solo una foto o captura", "No tengo logo"]}]};
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const form = document.getElementById('form');
+
+const optHTML = (q, o, i, type) => {
+  const id = q.id + '_' + i;
+  let inner = esc(o.l ?? o);
+  if (q.t === 'palette') inner = `<div class="sw">${o.c.map(c => `<i style="background:${c}"></i>`).join('')}</div>${esc(o.l)}`;
+  if (q.t === 'font') inner = `<div class="sample" style="font-family:${o.f}">${esc(CFG.sample)}</div>${esc(o.l)}<span class="sub">${esc(o.d)}</span>`;
+  if (q.t === 'card') inner = `${esc(o.l)}<span class="sub">${esc(o.d)}</span>`;
+  return `<label class="opt"><input type="${type}" id="${id}" name="${q.id}" value="${esc(o.l ?? o)}"><span>${inner}</span></label>`;
+};
+
+form.innerHTML = CFG.q.map((q, n) => {
+  const head = `<h2><b>${n + 1}</b>${esc(q.h)}</h2>${q.hint ? `<p class="hint">${esc(q.hint)}</p>` : ''}`;
+  let body = '';
+  if (q.t === 'text') body = `<input type="text" id="${q.id}" placeholder="${esc(q.ph || '')}">`;
+  else if (q.t === 'area') body = `<textarea id="${q.id}" placeholder="${esc(q.ph || '')}"></textarea>`;
+  else {
+    const type = q.max === 1 ? 'radio' : 'checkbox';
+    const wide = ['palette', 'font', 'card'].includes(q.t);
+    body = `<div class="${wide ? 'grid' : 'opts'}" data-max="${q.max || 99}">${q.o.map((o, i) => optHTML(q, o, i, type)).join('')}</div>`;
+    if (q.other) body += `<div class="extra"><input type="text" id="${q.id}_otro" placeholder="${esc(q.other)}"></div>`;
+  }
+  return `<section class="q" id="s_${q.id}">${head}${body}</section>`;
+}).join('');
+
+const answer = q => {
+  let a = '';
+  if (q.t === 'text' || q.t === 'area') a = document.getElementById(q.id).value.trim();
+  else {
+    a = [...document.querySelectorAll(`input[name="${q.id}"]:checked`)].map(e => e.value).join(', ');
+    const ot = document.getElementById(q.id + '_otro');
+    if (ot && ot.value.trim()) a += (a ? ' · ' : '') + ot.value.trim();
+  }
+  return a;
+};
+
+const update = () => {
+  document.querySelectorAll('[data-max]').forEach(g => {
+    const max = +g.dataset.max;
+    const boxes = [...g.querySelectorAll('input[type=checkbox]')];
+    const on = boxes.filter(b => b.checked).length;
+    boxes.forEach(b => b.disabled = !b.checked && on >= max);
+  });
+  const done = CFG.q.filter(q => answer(q)).length;
+  document.getElementById('fill').style.width = (done / CFG.q.length * 100) + '%';
+  document.getElementById('count').textContent = `${done} de ${CFG.q.length}`;
+};
+
+const summary = () => `*Brief de marca · ${CFG.brand}*\n\n` + CFG.q.map((q, n) => `*${n + 1}. ${q.h}*\n${answer(q) || '—'}`).join('\n\n');
+
+document.addEventListener('input', update);
+document.addEventListener('change', update);
+document.getElementById('wa').addEventListener('click', e => {
+  e.currentTarget.href = 'https://wa.me/' + (CFG.phone || '') + '?text=' + encodeURIComponent(summary());
+});
+document.getElementById('cp').addEventListener('click', async () => {
+  const ok = document.getElementById('ok');
+  try { await navigator.clipboard.writeText(summary()); ok.textContent = 'Copiado. Pégalo en el chat y listo.'; }
+  catch { ok.textContent = 'No se pudo copiar automáticamente. Usa el botón de WhatsApp.'; }
+});
+update();
+}
+</script>
+</body>
+</html>
